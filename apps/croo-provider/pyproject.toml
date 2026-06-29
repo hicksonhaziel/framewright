@@ -1,0 +1,21 @@
+[project]
+name = "framewright-croo-provider"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+  "framewright-artifacts",
+  "framewright-core",
+  "framewright-croo"
+]
+
+[tool.uv.sources]
+framewright-artifacts = { workspace = true }
+framewright-core = { workspace = true }
+framewright-croo = { workspace = true }
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/framewright_croo_provider"]
